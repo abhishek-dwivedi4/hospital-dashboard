@@ -2,7 +2,7 @@
 
 An interactive dashboard built on a cleaned hospital admissions dataset (54,860 patient records, May 2019 to May 2024).
 
-**Live demo:** https://YOUR-USERNAME.github.io/hospital-dashboard/
+**Live demo:** (https://abhishek-dwivedi4.github.io/hospital-dashboard/)
 
 ## Features
 - 5 KPIs: patients, average stay, total billing (USD), average bill per patient, emergency share
